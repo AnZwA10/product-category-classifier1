@@ -2,8 +2,6 @@
 
 Model de învățare automată care **sugerează categoria unui produs pe baza titlului lui** (ex. `bosch serie 4 kgv39vl31g` → *Fridge Freezers*). Scopul: să înlocuiască clasificarea manuală a produselor noi dintr-un magazin online.
 
-**Rezultat:** ~**99,1% acuratețe** pe produse nevăzute la antrenare (10 categorii, F1 > 0,97 pe fiecare). Modelul spune și cât de sigur este, așa că predicțiile nesigure pot fi trimise la verificare manuală.
-
 ## Structura proiectului
 
 ```
@@ -25,8 +23,8 @@ Model de învățare automată care **sugerează categoria unui produs pe baza t
 Ai nevoie de Python 3.9+.
 
 ```bash
-git clone <URL-ul-acestui-repozitoriu>
-cd <numele-folderului>
+git clone https://github.com/AnZwA10/product-category-classifier1.git
+cd product-category-classifier1
 python -m pip install -r requirements.txt
 ```
 
