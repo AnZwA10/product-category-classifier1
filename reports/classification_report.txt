@@ -1,0 +1,18 @@
+Acuratete: 0.9914
+
+                  precision    recall  f1-score   support
+
+            CPUs      1.000     0.997     0.998       626
+ Digital Cameras      0.998     0.996     0.997       494
+     Dishwashers      0.998     0.997     0.997       585
+        Freezers      0.969     0.983     0.976       353
+ Fridge Freezers      0.986     0.986     0.986       976
+         Fridges      0.979     0.974     0.976       681
+      Microwaves      0.991     0.998     0.994       425
+   Mobile Phones      0.999     0.994     0.996       681
+             TVs      0.995     0.997     0.996       646
+Washing Machines      0.994     0.997     0.996       698
+
+        accuracy                          0.991      6165
+       macro avg      0.991     0.992     0.991      6165
+    weighted avg      0.991     0.991     0.991      6165
